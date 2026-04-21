@@ -1,0 +1,23 @@
+# Obsidian 작업 공간 설정 (기기마다 다름)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# 플러그인 캐시 및 임시 파일
+.obsidian/plugins/*/data.json
+
+# Obsidian Sync 내부 파일
+.obsidian/sync.json
+
+# 운영체제 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 임시/잠금 파일
+*.tmp
+*.lock
+
+# Attachments 내 대용량 파일 (필요 시 주석 해제)
+# Attachments/*.pdf
+# Attachments/*.mp4
+# Attachments/*.mov
